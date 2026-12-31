@@ -1,5 +1,7 @@
 # Histogram Equalization — HPC Project
 
+**Live interactive demo:** [link2004tw.github.io/projects/parallel-histogram-equalization/](https://link2004tw.github.io/projects/parallel-histogram-equalization/) — live equalization on sample or uploaded images plus the benchmark charts from the report.
+
 Grayscale histogram equalization implemented three ways and benchmarked on the
 same machine and the same image set:
 
